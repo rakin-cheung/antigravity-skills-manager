@@ -1,0 +1,12 @@
+{
+  "name": "antigravity-skills-manager",
+  "displayName": "Antigravity Skills 管理器",
+  "version": "1.0.0",
+  "description": "視覺化管理本機全域 Skills：依使用階段快速查找繁中說明、查看全文、一鍵更新、歸檔復原與同步清鎖檔刪除。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "開啟 Skills 管理器檢視目前所有技能與中文說明",
+    "幫我檢查有哪些全域技能可以更新",
+    "幫新安裝的技能補寫繁體中文說明並存入 Skills 管理器"
+  ]
+}

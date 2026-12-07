@@ -1,0 +1,104 @@
+{
+  "grill-tree": {
+    "category": "動手前思考",
+    "summary": "融合 Matt Pocock 設計樹與 Antigravity 原生卡片 UI 的批次壓測訪談。",
+    "whenToUse": "規劃新功能、架構改動或有模糊需求時，想在寫程式前快速釐清所有決策分支。",
+    "triggerExamples": ["用 grill-tree 壓測這個設計", "先用 grill-tree 跟我對齊需求"]
+  },
+  "grilling": {
+    "category": "動手前思考",
+    "summary": "Matt Pocock 原版純文字設計樹訪談，按前沿分輪批次提問並派子代理查事實。",
+    "whenToUse": "偏好純文字 Markdown 回覆（例如用 yes 一口氣批示整輪問題）且不想動手寫碼時。",
+    "triggerExamples": ["grill me on this plan", "用 grilling 壓測這個想法"]
+  },
+  "grill-me": {
+    "category": "動手前思考",
+    "summary": "Matt Pocock 版 /grill-me 入口外殼（會轉呼叫 grilling 技能）。",
+    "whenToUse": "在跨工具環境想透過 /grill-me 觸發 Matt Pocock 設計樹訪談時（Antigravity 原生也有內建 /grill-me）。",
+    "triggerExamples": ["呼叫 mattpocock 的 grill-me"]
+  },
+  "sharpen": {
+    "category": "動手前思考",
+    "summary": "不直接動工，先把你的 prompt 改寫成「頂尖專家會做但你沒問到」的深度規格。",
+    "whenToUse": "準備啟動重要任務、覺得自己的提問還不夠精準，或想讓 AI 先指出該驗證的假設時。",
+    "triggerExamples": ["/sharpen 幫我優化這個任務指令", "先 sharpen 我的需求再動手"]
+  },
+  "reframe": {
+    "category": "動手前思考",
+    "summary": "幫你把「說不清在做什麼」的需求對映到 8～12 個專業術語與跨領域成熟解法。",
+    "whenToUse": "卡在抽象概念命名、不知道業界怎麼稱呼這類系統問題，或想找參考架構時。",
+    "triggerExamples": ["/reframe 我想做一個類似……的東西", "幫我 reframe 這個問題定義"]
+  },
+  "in-your-own-words": {
+    "category": "動手前思考",
+    "summary": "極簡防誤解開關：強迫 Agent 先用自己的話重述你的目標與問題。",
+    "whenToUse": "剛交代完複雜背景，想在 10 秒內確認 Agent 有沒有聽懂你的真實意圖時。",
+    "triggerExamples": ["/in-your-own-words", "先用你自己的話重述我的目標"]
+  },
+  "architect": {
+    "category": "動手前思考",
+    "summary": "動手跨模組寫碼前，先畫出 2 種型別、介面與模組邊界方案對比。",
+    "whenToUse": "改動會跨越函式或模組邊界、擔心直接寫死錯誤資料結構或抽象層時。",
+    "triggerExamples": ["/architect 先設計這個模組的介面與邊界", "先 architect 再寫碼"]
+  },
+  "blast-radius": {
+    "category": "調查與除錯",
+    "summary": "不只 grep caller，而是找出改動安全的核心前提，並寫腳本跑真碼驗證潛在破壞範圍。",
+    "whenToUse": "準備合併看起來很小但你不完全放心的 diff，或要修改共用基礎元件前。",
+    "triggerExamples": ["/blast-radius 評估這個改動會不會打壞別處", "檢查這個 PR 的 blast radius"]
+  },
+  "why": {
+    "category": "調查與除錯",
+    "summary": "禁止看程式碼腦補，強制從 git commit 與歷史紀錄查證「當初為什麼這樣寫」。",
+    "whenToUse": "看到奇怪的舊程式碼、feature flag 或 workaround，不敢貿然刪除或重構時。",
+    "triggerExamples": ["/why 為什麼這裡要這樣設計", "查一下這段邏輯的歷史脈絡"]
+  },
+  "benchmark-checklist": {
+    "category": "調查與除錯",
+    "summary": "效能優化與評測數據的防呆檢查表，排查假加速、瓶頸誤判與量測偏差。",
+    "whenToUse": "剛跑完 benchmark、準備報告加速幅度，或懷疑效能數字失真時。",
+    "triggerExamples": ["/benchmark-checklist 幫我檢核這組效能數據"]
+  },
+  "tdd": {
+    "category": "調查與除錯",
+    "summary": "嚴格紅綠重構流程：先寫會失敗的重現測試，再寫最小修復讓測試通過。",
+    "whenToUse": "修 bug 或實作有明確本地測試路徑的純邏輯功能時。",
+    "triggerExamples": ["/tdd 先寫失敗測試再修這個 bug"]
+  },
+  "interrogate": {
+    "category": "審查與收斂",
+    "summary": "對抗式程式碼審查：專門找會爆的邊界與缺陷，只保留「有實跑證據」的真 bug。",
+    "whenToUse": "寫完功能準備發 PR 前，想讓 Agent 當最嚴格的審查者把關 diff 時。",
+    "triggerExamples": ["/interrogate 嚴格審查目前的 git diff"]
+  },
+  "correct": {
+    "category": "審查與收斂",
+    "summary": "針對反覆發生的錯誤，依「架構 → 型別／Lint／CI → 測試 → 文件」最高層級根治。",
+    "whenToUse": "發現自己一直重複糾正 Agent 犯同一種錯，想把防呆寫進結構與檢查裡時。",
+    "triggerExamples": ["/correct 根治我們剛才反覆踩到的這類問題"]
+  },
+  "ketchup": {
+    "category": "溝通與寫作",
+    "summary": "快速補進度：整理自上次你發言後所有變更，並列出只看這則就能拍板的待決事項。",
+    "whenToUse": "長對話暫停一段時間回來，或 Agent 跑完一大輪任務想快速掌握現況時。",
+    "triggerExamples": ["/ketchup 幫我整理剛才改了什麼以及要我決定什麼"]
+  },
+  "bro": {
+    "category": "溝通與寫作",
+    "summary": "把上一則充滿工程行話的長回覆，直接翻譯成無術語的大白話。",
+    "whenToUse": "Agent 回覆太學術或太繞口，想立刻聽懂重點時。",
+    "triggerExamples": ["/bro 說人話", "用 bro 重講一次剛才的結論"]
+  },
+  "unslop": {
+    "category": "溝通與寫作",
+    "summary": "去除 AI 味、套話、廢話與過度修飾，讓文章與文件精煉直接。",
+    "whenToUse": "AI 寫完 README、公告、PR 說明或技術文章，讀起來很像公關廢話時。",
+    "triggerExamples": ["/unslop 精簡並去掉這段文字的 AI 味"]
+  },
+  "technical-writing": {
+    "category": "溝通與寫作",
+    "summary": "結合 Diátaxis、Google 開發者文件風格與簡明英文標準的技術寫作規範。",
+    "whenToUse": "撰寫正式 RFC、架構設計書、README、API 文件或高品質 PR 說明時。",
+    "triggerExamples": ["/technical-writing 幫我整理這份 RFC 文件"]
+  }
+}
